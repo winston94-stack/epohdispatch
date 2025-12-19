@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Epoh Dispatching Solutions</title>
+
+  <style>
+    :root {
+      --dark: #0f172a;
+      --primary: #1e293b;
+      --accent: #2563eb;
+      --light: #f8fafc;
+      --muted: #64748b;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Inter", Arial, sans-serif;
+      background: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #020617, #0f172a);
+      color: #fff;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 46px;
+      margin-bottom: 15px;
+      letter-spacing: -1px;
+    }
+
+    header p {
+      font-size: 20px;
+      max-width: 700px;
+      margin: 0 auto 30px;
+      color: #cbd5f5;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      padding: 14px 32px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s ease;
+    }
+
+    .btn-primary:hover {
+      background: #1d4ed8;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 70px auto;
+      padding: 0 20px;
+    }
+
+    .section-box {
+      background: #fff;
+      padding: 50px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+
+    h2 {
+      font-size: 34px;
+      margin-bottom: 20px;
+    }
+
+    p.lead {
+      font-size: 18px;
+      color: var(--muted);
+      max-width: 800px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: var(--light);
+      padding: 30px;
+      border-radius: 14px;
+      border: 1px solid #e5e7eb;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .stat h3 {
+      font-size: 36px;
+      margin: 0;
+      color: var(--accent);
+    }
+
+    .stat p {
+      margin-top: 5px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    ol {
+      padding-left: 20px;
+      font-size: 17px;
+    }
+
+    .cta {
+      background: linear-gradient(135deg, #2563eb, #1e40af);
+      color: #fff;
+      padding: 70px 20px;
+      text-align: center;
+      border-radius: 20px;
+    }
+
+    .cta h2 {
+      font-size: 38px;
+      margin-bottom: 15px;
+    }
+
+    .cta p {
+      font-size: 18px;
+      color: #e0e7ff;
+      margin-bottom: 30px;
+    }
+
+    footer {
+      background: #020617;
+      color: #94a3b8;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 34px; }
+      h2 { font-size: 28px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Epoh Dispatching Solutions</h1>
+  <p>Freight Dispatching Built for Owner-Operators & Small Fleets Who Want Consistent, High-Paying Loads</p>
+  <a href="#contact" class="btn-primary">Book a Free Call</a>
+</header>
+
+<section>
+  <div class="section-box">
+    <h2>What We Do</h2>
+    <p class="lead">
+      We handle load sourcing, rate negotiation, and paperwork so you can focus on driving.
+      Our job is simple: keep your truck moving only on lanes that make financial sense.
+    </p>
+
+    <div class="stats">
+      <div class="stat">
+        <h3>8%</h3>
+        <p>Per Load — No Contracts</p>
+      </div>
+      <div class="stat">
+        <h3>24/6</h3>
+        <p>Dispatcher Availability</p>
+      </div>
+      <div class="stat">
+        <h3>Zero</h3>
+        <p>Upfront Fees</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-box">
+    <h2>Why Carriers Choose Us</h2>
+    <div class="features">
+      <div class="card">
+        <h3>Rate Negotiation</h3>
+        <p>We don’t accept cheap freight. Every load is negotiated for RPM and lane value.</p>
+      </div>
+      <div class="card">
+        <h3>Lane Strategy</h3>
+        <p>Smart planning to avoid deadhead miles and low-yield routes.</p>
+      </div>
+      <div class="card">
+        <h3>Paperwork Handling</h3>
+        <p>Broker packets, rate cons, confirmations — handled professionally.</p>
+      </div>
+      <div class="card">
+        <h3>Pay-Per-Performance</h3>
+        <p>If the truck doesn’t make money, we don’t get paid.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-box">
+    <h2>How It Works</h2>
+    <ol>
+      <li>Free discovery call to understand your lanes and goals</li>
+      <li>Carrier Agreement + POA signed</li>
+      <li>We begin sourcing, negotiating, and booking loads</li>
+      <li>You drive. We handle the rest.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="cta">
+    <h2>Ready to Keep Your Truck Profitable?</h2>
+    <p>Let’s talk about your lanes, equipment, and income goals.</p>
+    <a href="mailto:contact@epohdispatch.com" class="btn-primary">Email Us Now</a>
+  </div>
+</section>
+
+<footer>
+  © 2025 Epoh Dispatching Solutions • All Rights Reserved
+</footer>
+
+</body>
+</html>
